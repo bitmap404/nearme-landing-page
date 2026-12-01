@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#100A24">
+  <meta name="description" content="NearMe — Discover nightlife, KTV, lounges, wellness and lifestyle destinations across Malaysia.">
+  <title>NearMe · Malaysia Nightlife &amp; Lifestyle Discovery</title>
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="config.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <!-- SCREEN 1: Language selection (on first visit; remembered afterwards). -->
+  <div id="languageScreen" class="language-screen" aria-labelledby="languageTitle">
+    <div class="language-glow one"></div><div class="language-glow two"></div>
+    <div class="intro-top"><img src="assets/nearme-logo.png" alt="NearMe" class="intro-logo-small"><span>NearMe<span class="brand-dot">.</span></span><span class="intro-top-right">MALAYSIA</span></div>
+    <main class="language-panel">
+      <div class="intro-emblem"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><img src="assets/nearme-logo.png" alt="NearMe logo"></div>
+      <div class="intro-kicker">NEARME · MALAYSIA</div>
+      <h1 id="languageTitle">Discover your scene<span>.</span><br><small>探索您的精彩生活。</small></h1>
+      <p class="intro-description">Choose your preferred language to continue.<br><span lang="zh-CN">请选择您的语言以继续。</span></p>
+      <div class="language-options" role="group" aria-label="Select language / 选择语言">
+        <button type="button" class="language-option" data-choose="en-US">
+          <span class="language-icon">EN</span>
+          <span class="language-name">English<small>Continue in English</small></span>
+          <span class="language-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button type="button" class="language-option" data-choose="zh-CN">
+          <span class="language-icon chinese">中</span>
+          <span class="language-name">简体中文<small lang="zh-CN">使用简体中文继续</small></span>
+          <span class="language-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+      <div class="intro-secure"><span class="pink-dot"></span> MALAYSIA NIGHTLIFE &amp; LIFESTYLE DISCOVERY</div>
+    </main>
+    <footer class="intro-footer">NearMe © <span id="introYear">2026</span> <span class="footer-divider">·</span> <span lang="zh-CN">靠近我</span></footer>
+  </div>
+
+  <!-- SCREEN 2: Landing, matched to NearMe's existing Mini App UI. -->
+  <div id="landingScreen" class="landing-screen" hidden>
+    <header class="topbar">
+      <div class="topbar-inner wrap">
+        <a class="brand" href="#home" aria-label="NearMe home"><img src="assets/nearme-logo.png" alt=""><span>NearMe<span class="brand-dot">.</span></span></a>
+        <nav class="desktop-links" aria-label="Landing navigation">
+          <a href="#categories" data-t="nav_categories">Categories</a>
+          <a href="#locations" data-t="nav_locations">Locations</a>
+          <a href="#how" data-t="nav_how">How it works</a>
+        </nav>
+        <div class="header-actions">
+          <button id="changeLanguage" class="lang-switch" type="button" aria-label="Change language"><span>◎</span><strong id="languageLabel">English</strong><span class="chevron">⌄</span></button>
+          <a class="header-open" data-link="telegram" href="#" data-t="nav_open">Open App ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="home" class="landing-main wrap">
+      <div class="hello-strip"><span class="eyebrow" data-t="afterdark">NEARME AFTER DARK ✦</span><span class="micro-tag">MALAYSIA · MY</span></div>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-shine"></div><div class="hero-grid-glow"></div>
+        <div class="hero-copy">
+          <div class="mini-badge"><span class="mini-badge-dot"></span><span data-t="hero_badge">MALAYSIA NIGHTLIFE &amp; LIFESTYLE</span></div>
+          <h1 id="heroTitle"><span data-t="hero_line1">Great places.</span><br><span class="gradient-text" data-t="hero_line2">Right around you.</span></h1>
+          <p data-t="hero_desc">Discover nightlife, KTV, lounges, wellness and lifestyle experiences — nearby or anywhere in Malaysia.</p>
+          <div class="hero-buttons">
+            <a href="#" class="primary-button" data-link="telegram"><svg class="tg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.3 4.3 18.1 19c-.2 1-1 1.25-1.8.78l-4.8-3.5-2.4 2.3c-.26.26-.48.48-.97.48l.35-4.95L17.5 6c.4-.35-.1-.55-.62-.2L5.7 12.9.9 11.4c-1.05-.32-1.06-1.05.22-1.55L19.9 2.6c.87-.32 1.63.2 1.4 1.7Z"/></svg><span data-t="open_telegram">Explore on Telegram</span><span aria-hidden="true">↗</span></a>
+            <a class="soft-button" href="#categories"><span data-t="browse_categories">Browse categories</span><span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-footnotes"><span>✦ <span data-t="hero_feature1">Browse by state &amp; city</span></span><span>✦ <span data-t="hero_feature2">Explore nearby</span></span></div>
+        </div>
+        <div class="hero-phone" aria-label="Illustration of the NearMe experience">
+          <div class="phone-ambient"></div>
+          <div class="phone-shell">
+            <div class="phone-notch"></div>
+            <div class="phone-content">
+              <div class="mock-top"><span class="mock-brand"><img src="assets/nearme-logo.png" alt="">NearMe<span class="brand-dot">.</span></span><span class="mock-avatar">◎</span></div>
+              <div class="mock-kicker" data-t="afterdark">NEARME AFTER DARK ✦</div>
+              <div class="mock-welcome" data-t="mock_welcome">Hello, explorer</div>
+              <div class="mock-hero"><span data-t="mock_hero">DISCOVER YOUR SCENE</span><strong data-t="mock_scene">Find your next favorite spot.</strong><span class="mock-location">⌖ <span data-t="mock_malaysia">Explore Malaysia</span></span></div>
+              <div class="mock-heading" data-t="mock_category">Explore by category</div>
+              <div class="mock-grid"><div class="mock-tile"><span>♬</span><small data-t="cat_ktv">KTV &amp; Karaoke</small></div><div class="mock-tile"><span>✧</span><small data-t="cat_wellness">Wellness</small></div><div class="mock-tile"><span>◈</span><small data-t="cat_lounges">Lounges</small></div><div class="mock-tile"><span>♫</span><small data-t="cat_nightlife">Nightlife</small></div></div>
+              <div class="mock-nav"><span>⌂<small data-t="nav_discover">Discover</small></span><span>♡<small data-t="nav_saved">Saved</small></span><span>⌖<small data-t="nav_map">Map</small></span><span>◎<small data-t="nav_community">Community</small></span></div>
+            </div>
+          </div>
+          <div class="phone-bubble bubble-a"><span>⌖</span> <span data-t="phone_flexible">Discover across Malaysia</span></div>
+          <div class="phone-bubble bubble-b">✦ <span data-t="phone_lifestyle">Your next experience</span></div>
+        </div>
+      </section>
+
+      <section class="category-section scroll-target" id="categories">
+        <div class="section-heading"><div><div class="section-kicker" data-t="category_kicker">EXPLORE BY CATEGORY</div><h2 data-t="category_title">What are you looking for?</h2><p data-t="category_desc">From lively nights to a relaxing escape, find your kind of place.</p></div><span class="section-index">01 / 03</span></div>
+        <div class="category-grid">
+          <article class="category-card"><span class="category-symbol">♫</span><div><h3 data-t="cat_nightlife">Nightlife</h3><p data-t="cat_nightlife_desc">Clubs &amp; nightlife</p></div><span class="card-arrow">↗</span></article>
+          <article class="category-card"><span class="category-symbol">♬</span><div><h3 data-t="cat_ktv">KTV &amp; Karaoke</h3><p data-t="cat_ktv_desc">Sing &amp; celebrate</p></div><span class="card-arrow">↗</span></article>
+          <article class="category-card"><span class="category-symbol">◈</span><div><h3 data-t="cat_lounges">Lounges</h3><p data-t="cat_lounges_desc">Take it easy</p></div><span class="card-arrow">↗</span></article>
+          <article class="category-card"><span class="category-symbol">◉</span><div><h3 data-t="cat_bars">Pubs &amp; Bars</h3><p data-t="cat_bars_desc">Meet &amp; unwind</p></div><span class="card-arrow">↗</span></article>
+          <article class="category-card"><span class="category-symbol">♪</span><div><h3 data-t="cat_music">Live Music</h3><p data-t="cat_music_desc">Feel the rhythm</p></div><span class="card-arrow">↗</span></article>
+          <article class="category-card"><span class="category-symbol">✧</span><div><h3 data-t="cat_wellness">Wellness</h3><p data-t="cat_wellness_desc">Relax &amp; recharge</p></div><span class="card-arrow">↗</span></article>
+          <article class="category-card"><span class="category-symbol">☕</span><div><h3 data-t="cat_cafe">Cafés</h3><p data-t="cat_cafe_desc">Coffee &amp; catch-ups</p></div><span class="card-arrow">↗</span></article>
+          <article class="category-card"><span class="category-symbol">✦</span><div><h3 data-t="cat_lifestyle">Lifestyle</h3><p data-t="cat_lifestyle_desc">More local experiences</p></div><span class="card-arrow">↗</span></article>
+        </div>
+        <div class="section-cta"><span data-t="category_cta_note">All categories are available inside the Mini App.</span><a href="#" data-link="telegram"><span data-t="category_cta">Start exploring</span> ↗</a></div>
+      </section>
+
+      <section class="locations-section scroll-target" id="locations">
+        <div class="location-card">
+          <div class="location-content"><div class="section-kicker" data-t="location_kicker">EXPLORE MALAYSIA</div><h2><span data-t="location_title1">Near you.</span><br><span class="gradient-text" data-t="location_title2">Or anywhere next.</span></h2><p data-t="location_desc">Planning a weekend in another city? Browse by state and area, or find places around you when you're out.</p>
+          <label class="state-label" for="statePicker" data-t="select_state">Choose a state or federal territory</label>
+          <div class="state-control"><span aria-hidden="true">⌖</span><select id="statePicker" aria-label="State or federal territory"></select><span class="state-arrow">⌄</span></div>
+          <p id="selectedLocationText" class="location-note" aria-live="polite"></p>
+          <a href="#" class="primary-button location-button" data-link="telegram"><span data-t="location_cta">Open NearMe to explore</span> ↗</a></div>
+          <div class="location-visual" aria-hidden="true"><div class="location-orbit orb1"></div><div class="location-orbit orb2"></div><div class="location-center"><span>⌖</span><strong>MY</strong></div><span class="city-marker m1" data-t="city_kl">Kuala Lumpur</span><span class="city-marker m2" data-t="city_penang">Penang</span><span class="city-marker m3" data-t="city_johor">Johor Bahru</span><span class="city-marker m4" data-t="city_kk">Kota Kinabalu</span><span class="city-marker m5" data-t="city_kuching">Kuching</span></div>
+        </div>
+      </section>
+
+      <section class="how-section scroll-target" id="how"><div class="section-heading"><div><div class="section-kicker" data-t="how_kicker">THE NEARME EXPERIENCE</div><h2 data-t="how_title">Your next plan starts here.</h2><p data-t="how_desc">A simple way to discover what's happening around Malaysia.</p></div><span class="section-index">03 / 03</span></div><div class="how-grid"><div class="how-card"><span class="how-num">01</span><div class="how-icon">⌖</div><h3 data-t="step1_title">Choose your area</h3><p data-t="step1_desc">Start nearby or browse another city.</p></div><div class="how-card"><span class="how-num">02</span><div class="how-icon">✦</div><h3 data-t="step2_title">Find your scene</h3><p data-t="step2_desc">Explore places by category and interest.</p></div><div class="how-card"><span class="how-num">03</span><div class="how-icon">↗</div><h3 data-t="step3_title">Open in Telegram</h3><p data-t="step3_desc">View listings and find out more inside NearMe.</p></div></div></section>
+
+      <section class="bottom-cta"><div class="bottom-cta-content"><span class="section-kicker" data-t="closing_kicker">READY TO EXPLORE?</span><h2 data-t="closing_title">Discover more with NearMe.</h2><p data-t="closing_desc">Your gateway to Malaysia's nightlife and lifestyle discoveries.</p><a href="#" class="primary-button" data-link="telegram"><span data-t="open_telegram">Explore on Telegram</span><span>↗</span></a></div></section>
+      <section class="partner-note"><div><strong data-t="business_title">Own a business?</strong><p data-t="business_desc">Bring your venue or service to NearMe's discovery platform.</p></div><a class="partner-link" href="#" data-link="advertiser"><span data-t="business_cta">Advertise with NearMe</span> ↗</a></section>
+    </main>
+
+    <footer class="site-footer wrap"><a class="brand footer-brand" href="#home"><img src="assets/nearme-logo.png" alt=""><span>NearMe<span class="brand-dot">.</span></span></a><div><p data-t="footer_brand">Malaysia Nightlife &amp; Lifestyle Discovery</p><small><span data-t="footer_legal">For adult audiences. Advertised listings are subject to review.</span> <span>·</span> <span>© <span id="currentYear">2026</span> NearMe</span></small></div><a id="privacyLink" href="#" hidden data-t="privacy">Privacy notice</a></footer>
+    <nav class="mobile-bottom-nav" aria-label="Page navigation"><a href="#home" class="mobile-nav-active"><span>⌂</span><small data-t="nav_discover">Discover</small></a><a href="#categories"><span>✦</span><small data-t="nav_categories">Categories</small></a><a href="#locations"><span>⌖</span><small data-t="nav_locations">Locations</small></a><a href="#how"><span>◎</span><small data-t="nav_how_short">About</small></a></nav>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
